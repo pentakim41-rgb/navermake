@@ -106,6 +106,13 @@
       "role": "user",
       "created_at": "2026-12-20 23:52:33",
       "memo": ""
+    },
+    "bb": {
+      "hash": "b7d3b02d1a54e2e8c98eb2d739b1050fc2fd1e1099dace099ada05893eb24a62",
+      "salt": "33e5f6e6b3792a110eb7ad3f50c650ef",
+      "role": "user",
+      "created_at": "2026-12-20 23:53:12",
+      "memo": ""
     }
   }
 }
