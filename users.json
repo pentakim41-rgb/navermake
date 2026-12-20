@@ -99,6 +99,13 @@
       "role": "user",
       "created_at": "2026-11-21 08:58:44",
       "memo": ""
+    },
+    "as": {
+      "hash": "abf4dfb990d37b19366117095adb2dea142e909dd29d2ffd36c6b286e4a0337a",
+      "salt": "583ef433b6dfb8a9721492e7ba5fd406",
+      "role": "user",
+      "created_at": "2026-12-20 23:52:33",
+      "memo": ""
     }
   }
 }
