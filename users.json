@@ -127,6 +127,13 @@
       "role": "user",
       "created_at": "2026-12-21 00:06:36",
       "memo": ""
+    },
+    "ee": {
+      "hash": "b9f2b3aa83f722db99083f6c7fbb3aa7b0b7ccac71593f7d6f21b659c4e0594e",
+      "salt": "f39961c08675b4e037ba55d5cdf58aa5",
+      "role": "user",
+      "created_at": "2026-12-26 14:10:52",
+      "memo": ""
     }
   }
 }
